@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/restaurant-website/static/css/main.a32e57c3.css",
+    "main.js": "/restaurant-website/static/js/main.1c3bc943.js",
+    "index.html": "/restaurant-website/index.html",
+    "main.a32e57c3.css.map": "/restaurant-website/static/css/main.a32e57c3.css.map",
+    "main.1c3bc943.js.map": "/restaurant-website/static/js/main.1c3bc943.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a32e57c3.css",
+    "static/js/main.1c3bc943.js"
+  ]
+}
